@@ -1,1 +1,67 @@
-ewogICJzdGlja2llcyI6IFsKICAgIHsKICAgICAgImlkIjogInNlZWQtczEiLAogICAgICAidGV4dCI6ICJFcCA1ODogR2FyeSB3YXRjaGVzIHRoZSBTdXBlciBCb3dsLCBtZWRpY2luZSBhZCBsb29wIiwKICAgICAgInUiOiAwCiAgICB9LAogICAgewogICAgICAiaWQiOiAic2VlZC1zNSIsCiAgICAgICJ0ZXh0IjogIkVwIDU5IGlkZWE6ID8iLAogICAgICAidSI6IDAKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJzbXg0MDI2aHVha3lhciIsCiAgICAgICJ0ZXh0IjogIkxvY2sgaW4hIiwKICAgICAgInUiOiAxNzk2MDg3NDA0MDkwCiAgICB9LAogICAgewogICAgICAiaWQiOiAic214NDN5d3l5YnFpZjgiLAogICAgICAidGV4dCI6ICJTcGFuaXNoIHF1aXogRnJpZGF5LCBTYW1lIGZvciBwaHlzaWNzIiwKICAgICAgInUiOiAxNzk2MDkzOTk1ODQyCiAgICB9LAogICAgewogICAgICAiaWQiOiAic214NDN6b3ZtaG1tZWUiLAogICAgICAidGV4dCI6ICJNYXRoIFF1aXogd2VkbmVzZGF5IChJIHRoaW5rIGxvbCkiLAogICAgICAidSI6IDE3OTYwOTQwMTE4ODIKICAgIH0KICBdLAogICJ0b2RvcyI6IFsKICAgIHsKICAgICAgImlkIjogInNlZWQtdDMiLAogICAgICAidGV4dCI6ICJSRUFDSCBwcmVzZW50YXRpb24sIERlYyA4IiwKICAgICAgImRvbmUiOiBmYWxzZSwKICAgICAgInUiOiAwCiAgICB9LAogICAgewogICAgICAiaWQiOiAic2VlZC10NCIsCiAgICAgICJ0ZXh0IjogIkFzayBNYW1hIGFib3V0IHBheWJhY2ssIERlYyAyIiwKICAgICAgImRvbmUiOiB0cnVlLAogICAgICAidSI6IDE3OTYwOTA4MTgyMDgKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJzZWVkLXQ1IiwKICAgICAgInRleHQiOiAiTVRCIGNvZGUgb2YgY29uZHVjdCBtZWV0aW5nLCBEZWMgMSwgNDozMCBQTSIsCiAgICAgICJkb25lIjogZmFsc2UsCiAgICAgICJ1IjogMAogICAgfSwKICAgIHsKICAgICAgImlkIjogInNlZWQtdDYiLAogICAgICAidGV4dCI6ICJTY3JldyBkb3duIHRoZSBsb29zZSBOVk1lIGRyaXZlIiwKICAgICAgImRvbmUiOiBmYWxzZSwKICAgICAgInUiOiAwCiAgICB9LAogICAgewogICAgICAiaWQiOiAicjIwMjYxMTMwLTE2NTEtbWF0aCIsCiAgICAgICJ0ZXh0IjogIkRvIE1hdGggSG9tZXdvcmsgZHVlIERlYy4gMm5kIiwKICAgICAgImRvbmUiOiBmYWxzZSwKICAgICAgInUiOiAxNzk2MDg2NTUwNzEwCiAgICB9LAogICAgewogICAgICAiaWQiOiAidG14NDA0YnZvamo0cHMiLAogICAgICAidGV4dCI6ICJNYWtlIGFub3RoZXIgZ2lmIG9yIG11bHRpcGxpY2l0eSBmb3IgZGlnaXRhbCBwaG90bywgZHVlIHRoaXMgZnJpZGF5ISIsCiAgICAgICJkb25lIjogZmFsc2UsCiAgICAgICJ1IjogMTc5NjA4NzQ5MzkyNAogICAgfSwKICAgIHsKICAgICAgImlkIjogInIyMDI2MTEzMC0xOTEyLXNub3dwYW50cyIsCiAgICAgICJ0ZXh0IjogIlRyeSBvbiBzbm93IHBhbnRzIiwKICAgICAgImRvbmUiOiBmYWxzZSwKICAgICAgInUiOiAxNzk2MDk0NzQwMjUwCiAgICB9CiAgXQp9Cg==
+{
+  "stickies": [
+    {
+      "id": "seed-s1",
+      "text": "Ep 58: Gary watches the Super Bowl, medicine ad loop",
+      "u": 0
+    },
+    {
+      "id": "seed-s2",
+      "text": "360 camera for the Berkeley roads project",
+      "u": 0
+    },
+    {
+      "id": "seed-s3",
+      "text": "Trainer to Riders Republic relay",
+      "u": 0
+    },
+    {
+      "id": "seed-s4",
+      "text": "Ask Craig at Wandrer about full history",
+      "u": 0
+    },
+    {
+      "id": "seed-s5",
+      "text": "Ep 59 idea: ?",
+      "u": 0
+    }
+  ],
+  "todos": [
+    {
+      "id": "seed-t1",
+      "text": "Turn in Digital Photo #6b (due Dec 3)",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t2",
+      "text": "Spanish Película Día 1, due Dec 6",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t3",
+      "text": "REACH presentation, Dec 8",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t4",
+      "text": "Ask Mama about payback, Dec 2",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t5",
+      "text": "MTB code of conduct meeting, Dec 1, 4:30 PM",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t6",
+      "text": "Screw down the loose NVMe drive",
+      "done": false,
+      "u": 0
+    }
+  ]
+}
