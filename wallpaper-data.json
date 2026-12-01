@@ -20,8 +20,8 @@
     {
       "id": "seed-t2",
       "text": "Spanish Película Día 1, due Dec 6",
-      "done": false,
-      "u": 0
+      "done": true,
+      "u": 1796087939445
     },
     {
       "id": "seed-t3",
