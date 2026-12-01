@@ -1,6 +1,73 @@
 {
-  "stickies": [],
+  "stickies": [
+    {
+      "id": "seed-s1",
+      "text": "Ep 58: Gary watches the Super Bowl, medicine ad loop",
+      "u": 0
+    },
+    {
+      "id": "seed-s2",
+      "text": "360 camera for the Berkeley roads project",
+      "u": 0
+    },
+    {
+      "id": "seed-s3",
+      "text": "Trainer to Riders Republic relay",
+      "u": 0
+    },
+    {
+      "id": "seed-s4",
+      "text": "Ask Craig at Wandrer about full history",
+      "u": 0
+    },
+    {
+      "id": "seed-s5",
+      "text": "Ep 59 idea: ?",
+      "u": 0
+    }
+  ],
   "todos": [
-    {"id": "r20261130-1651-math", "text": "Do Math Homework due Dec. 2nd", "done": false, "u": 1796086550710}
+    {
+      "id": "seed-t1",
+      "text": "Turn in Digital Photo #6b (due Dec 3)",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t2",
+      "text": "Spanish Película Día 1, due Dec 6",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t3",
+      "text": "REACH presentation, Dec 8",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t4",
+      "text": "Ask Mama about payback, Dec 2",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t5",
+      "text": "MTB code of conduct meeting, Dec 1, 4:30 PM",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "seed-t6",
+      "text": "Screw down the loose NVMe drive",
+      "done": false,
+      "u": 0
+    },
+    {
+      "id": "r20261130-1651-math",
+      "text": "Do Math Homework due Dec. 2nd",
+      "done": false,
+      "u": 1796086550710
+    }
   ]
 }
