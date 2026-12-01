@@ -18,12 +18,6 @@
   ],
   "todos": [
     {
-      "id": "seed-t2",
-      "text": "Spanish Película Día 1, due Dec 6",
-      "done": false,
-      "u": 1796087953252
-    },
-    {
       "id": "seed-t3",
       "text": "REACH presentation, Dec 8",
       "done": false,
