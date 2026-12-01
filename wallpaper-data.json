@@ -1,4 +1,6 @@
 {
   "stickies": [],
-  "todos": []
+  "todos": [
+    {"id": "r20261130-1651-math", "text": "Do Math Homework due Dec. 2nd"}
+  ]
 }
